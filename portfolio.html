@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the creative portfolio of Aysha Nasrin M - Showcasing Canva designs, UI/UX projects, and web development work.">
+  <title>Portfolio | Aysha Nasrin M</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="preloader" id="preloader">
+    <div class="preloader-spinner"></div>
+    <div class="preloader-text">Loading</div>
+  </div>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="main-navbar">
+    <div class="container">
+      <a class="navbar-brand navbar-brand-custom" href="index.html">Aysha<span style="color: var(--accent-2);">.</span></a>
+      <button class="navbar-toggler navbar-toggler-custom" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link nav-link-custom" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-bg">
+      <div class="page-header-shape page-header-shape-1"></div>
+      <div class="page-header-shape page-header-shape-2"></div>
+    </div>
+    <div class="section-tag"><i class="bi bi-grid-3x3-gap-fill"></i> Portfolio</div>
+    <h1 class="section-title">My Creative <span class="gradient-text">Work</span></h1>
+    <div class="breadcrumb-custom">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <span class="current">Portfolio</span>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section-padding">
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div class="portfolio-filter reveal">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Projects</button>
+        <button class="filter-btn" data-filter="canva" id="filter-canva">Canva Design</button>
+        <button class="filter-btn" data-filter="uiux" id="filter-uiux">UI/UX</button>
+        <button class="filter-btn" data-filter="web" id="filter-web">Web Design</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="row g-4 stagger-children">
+        <!-- Project 1 -->
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+          <div class="portfolio-card" id="portfolio-1">
+            <div class="portfolio-image-wrapper">
+              <img src="assets/images/pizza.png" alt="Wood Fired Pizza Restaurant" class="portfolio-image">
+              <div class="portfolio-overlay">
+                <button class="portfolio-overlay-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Web Design</span>
+              <h3 class="portfolio-title">Wood Fired Pizza Restaurant</h3>
+              <p class="portfolio-desc">Designed and developed a responsive restaurant website with engaging visuals, menu showcase, smooth navigation, and customer-focused ordering flow.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="canva">
+          <div class="portfolio-card" id="portfolio-2">
+            <div class="portfolio-image-wrapper">
+              <img src="assets/images/donut poster.png" alt="Donut Brand Poster" class="portfolio-image">
+              <div class="portfolio-overlay">
+                <button class="portfolio-overlay-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Poster Design</span>
+              <h3 class="portfolio-title">Donut Brand Poster</h3>
+              <p class="portfolio-desc">Eye-catching promotional poster design for a donut brand featuring vibrant colors, appetizing product focus, modern typography, and social media marketing visuals.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+          <div class="portfolio-card" id="portfolio-3">
+            <div class="portfolio-image-wrapper">
+              <img src="assets/images/website.png" alt="Landing Page Design" class="portfolio-image">
+              <div class="portfolio-overlay">
+                <button class="portfolio-overlay-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Web Design</span>
+              <h3 class="portfolio-title">Video Editor Website</h3>
+              <p class="portfolio-desc">Designed a modern video editor platform website with clean UI, feature showcase sections, pricing plans, and smooth user-friendly navigation for creators.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="canva">
+          <div class="portfolio-card" id="portfolio-4">
+            <div class="portfolio-image-wrapper">
+              <img src="assets/images/burger poster.png" alt="Burger Promotional Poster" class="portfolio-image">
+              <div class="portfolio-overlay">
+                <button class="portfolio-overlay-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Poster Design</span>
+              <h3 class="portfolio-title">Burger Promotional Poster</h3>
+              <p class="portfolio-desc"> Designed a bold and mouth-watering burger promotional poster with high-impact visuals, modern typography, discount highlights, and social media marketing focus for food branding.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="uiux">
+          <div class="portfolio-card" id="portfolio-5">
+            <div class="portfolio-image-wrapper">
+              <img src="assets/images/website1.png" alt="E-commerce App UI" class="portfolio-image">
+              <div class="portfolio-overlay">
+                <button class="portfolio-overlay-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Poster Design</span>
+              <h3 class="portfolio-title">Website Promotion Poster</h3>
+              <p class="portfolio-desc"> Designed a modern promotional poster showcasing a responsive website with UI mockups, highlighting key features, user experience, and branding for digital presence and marketing use.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="col-lg-4 col-md-6 portfolio-item" data-category="web">
+          <div class="portfolio-card" id="portfolio-6">
+            <div class="portfolio-image-wrapper">
+              <img src="assets/images/animesite.png" alt="Portfolio Website Redesign" class="portfolio-image">
+              <div class="portfolio-overlay">
+                <button class="portfolio-overlay-btn" aria-label="View project"><i class="bi bi-arrow-up-right"></i></button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-category">Web Design</span>
+              <h3 class="portfolio-title">Anime Custom Merchandise Store</h3>
+              <p class="portfolio-desc"> Designed a modern anime-themed e-commerce website for customized merchandise, featuring product collections, character-inspired designs, intuitive navigation, and a seamless shopping experience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="glass-card text-center reveal" style="padding: 60px 40px;">
+        <h2 class="section-title" style="margin-bottom: 16px;">Like What You <span class="gradient-text">See?</span></h2>
+        <p class="section-description mx-auto" style="margin-bottom: 32px;">
+          Let's create something beautiful together. I'm ready to bring your ideas to life with passion and creativity.
+        </p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <a href="contact.html" class="btn-gradient" id="portfolio-cta">
+            <i class="bi bi-rocket-takeoff"></i> Start a Project
+          </a>
+          <a href="services.html" class="btn-outline-glow">
+            <i class="bi bi-arrow-right"></i> View Services
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">Aysha<span style="color: var(--accent-2);">.</span></div>
+          <p class="footer-text">A passionate creative designer & freelancer crafting beautiful digital experiences from Tamil Nadu, India.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-link" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h4 class="footer-title">Quick Links</h4>
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="services.html" class="footer-link">Services</a>
+          <a href="portfolio.html" class="footer-link">Portfolio</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h4 class="footer-title">Services</h4>
+          <a href="services.html" class="footer-link">Canva Design</a>
+          <a href="services.html" class="footer-link">UI/UX Design</a>
+          <a href="services.html" class="footer-link">Web Development</a>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h4 class="footer-title">Contact Info</h4>
+          <a href="mailto:aysha@example.com" class="footer-link"><i class="bi bi-envelope me-2"></i>aysha@example.com</a>
+          <a href="#" class="footer-link"><i class="bi bi-geo-alt me-2"></i>Tamil Nadu, India</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aysha Nasrin M. All rights reserved. Made with <span class="heart">&hearts;</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
